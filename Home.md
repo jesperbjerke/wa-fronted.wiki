@@ -1,3 +1,5 @@
+## Configuration
+
 The idea with Fronted is that theme and plugin developers incorporate their configuration filter and add-on for their plugin or theme, without requiring the end user to use Fronted necessarily. This way, multiple configurations and add-ons can be hooked onto a single Fronted instance.
 
 **Here's the basics:**
