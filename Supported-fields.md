@@ -1,3 +1,8 @@
+### Standard fields
+* `post_content`
+* `post_title`
+* `post_thumbnail`
+
 ### Supported custom field types
 * Text `meta_text`
 * Text Area `meta_textarea`
