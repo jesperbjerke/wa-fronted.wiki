@@ -3,7 +3,7 @@
 * `post_title`
 * `post_thumbnail`
 
-### Supported custom field types
+### Custom field types
 * Text `meta_text`
 * Text Area `meta_textarea`
 * Number `meta_number`
@@ -13,7 +13,7 @@
 * Image `meta_image`
 * Select (dropdown) `meta_select`
 
-### Supported ACF field types
+### ACF field types
 * Text
 * Text Area
 * Number
@@ -27,7 +27,7 @@
 * Select
 * Radio
 
-### Supported WooCommerce fields (for simple product types)
+### WooCommerce fields (for simple product types)
 * SKU `woo_sku`
 * Price `woo_price`
 * Sale Price `woo_sale_price`
