@@ -6,6 +6,7 @@
 * **supported_acf_fields** modify supported ACF fields array (1 argument)
 * **supported_woo_fields** modify supported WooCommerce fields/values array (1 argument)
 * **supported_custom_fields** modify supported native custom field types (1 argument)
+* **wa_fronted_revisions** modify the returned array of revisions (2 arguments, $post_id, $revisions)
 
 ### Javascript
 > The javascript filters functions very similarly to their native PHP counterparts. Only difference is that these functions resides within the `wa_fronted` object, so to call the `add_filter` function, you type like so: `wa_fronted.add_filter('filter_name', function(value){ return value; });`
