@@ -15,7 +15,7 @@
 * **medium_extensions** modify extensions of the Medium Editor (2 arguments), passes an object with active extensions as the first argument *(which should be returned)*, and current editor options as second. Want to make a toolbar extension? [Look here](https://github.com/yabwe/medium-editor/tree/master/src/js/extensions)
 * **validate** add a custom validation method. Should only return true or false (4 arguments), `bool` (result), `value to validate`, `validation method called`, `comparison value`
 * **validation_msg** add a custom validation error message (3 arguments), `message`, `validation method`, `comparison value`
-* **revision_content** modify the contents of the revision field (3 arguments), `editor` (editor object + options), `revision` (revision object), `new_content` (revision contents)
-* **revision_db_value** modify the database value of revision field (if necessary) (3 arguments), `editor` (editor object + options), `revision` (revision object), `new_content` (revision contents)
+* **revision_content** modify the contents of the revision field (3 arguments), `new_content` (revision contents), `editor` (editor object + options), `revision` (revision object), `new_content` (revision contents)
+* **revision_db_value** modify the database value of revision field (if necessary) (3 arguments), `new_content` (revision contents), `editor` (editor object + options), `revision` (revision object)
 
 *I'll try to add filters where I see it could be useful, but if you are missing one, please post an issue requesting it*
