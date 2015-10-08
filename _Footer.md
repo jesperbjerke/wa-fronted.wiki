@@ -1,1 +1,1 @@
-> Are you making an extension or is your theme configured to support Fronted? Post an issue and I'll add it here!
+**Are you making an extension or is your theme configured to support Fronted? Post an issue and I'll add it here!**
