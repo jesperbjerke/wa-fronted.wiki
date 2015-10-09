@@ -4,7 +4,7 @@
 * **wa_fronted_before_scripts** runs before plugin has registered all its scripts and styles (passes complete JSON encoded options as argument)
 * **wa_fronted_after_scripts** runs after plugin has registered all its scripts and styles (passes complete JSON encoded options as argument)
 * **wa_fronted_save** runs after regular save function (passes $data as argument)
-* **wa_fronted_autosave** runs after regular autosave function (passes $data as argument)
+* **wa_fronted_autosave** runs after regular autosave function (passes $data and $autosave_post_id as argument)
 * **wa_fronted_toolbar** runs when bottom toolbar renders (before ending `</div>`) (passes complete JSON encoded options as argument)
 * **wa_fronted_settings_form** runs within the settings modal form element (passes complete JSON encoded options as argument)
 * **wa_fronted_settings_modal_footer** runs when settings modal footer renders (the container where the update button is, still inside the settings form element) (passes complete options array as argument)
