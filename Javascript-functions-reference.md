@@ -24,3 +24,4 @@
   * `specific_output_to` - {func} _(this_editor, this_options, db_value, output_content)_ - Output to specific element or attribute
   * `replace_html` - {func} _(element, new_content)_ - Replaces selector or jQuery object with new content
   * `validate` - {func} _(this_editor, this_options)_ - Runs validation function and trigger tooltip if invalid
+  * `i18n` - {func} _(string, arg1, arg2, ...)_ - Translates string if it exists, otherwise returns original
