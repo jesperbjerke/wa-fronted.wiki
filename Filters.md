@@ -7,7 +7,8 @@
 * **supported_woo_fields** modify supported WooCommerce fields/values array (1 argument)
 * **supported_custom_fields** modify supported native custom field types (1 argument)
 * **wa_fronted_revisions** modify the returned array of revisions (2 arguments), `$revisions`, `$post_id`
-* **wa_fronted_autosave_data** modif the data before it creates an autosave revision (2 arguments), `$autosave_data`, `$data`
+* **wa_fronted_autosave_data** modify the data before it creates an autosave revision (2 arguments), `$autosave_data`, `$data`
+* **wa_fronted_get_autosave** modify the data before it returns autosaved revision (1 argument), `$autosave`
 
 ### Javascript
 > The javascript filters functions very similarly to their native PHP counterparts. Only difference is that these functions resides within the `wa_fronted` object, so to call the `add_filter` function, you type like so: `wa_fronted.add_filter('filter_name', function(value){ return value; });`
