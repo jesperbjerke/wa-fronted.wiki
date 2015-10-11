@@ -22,5 +22,6 @@
 * **revision_db_value** modify the database value of revision field (if necessary) (3 arguments), `new_content` (revision contents), `editor` (editor object + options), `revision` (revision object)
 * **image_upload_toolbar** modify the array of button elements that is shown together with the image upload button (2 arguments), `buttons`, `editor_options`
 * **image_edit_toolbar** modify the array of button elements that is shown in the image edit toolbar (2 arguments), `buttons`, `editor_options`
+* **shortcode_actions** add your shortcode base to be called within `shortcode_action_{shortcode base}` instead of the regular shortcode edit input
 
 *I'll try to add filters where I see it could be useful, but if you are missing one, please post an issue requesting it*
