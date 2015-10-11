@@ -18,6 +18,9 @@
   * `hide_loading_spinner` - {func} - Hides loading spinner
   * `shortcode_from_attr` - {func} _(element)_ - Decodes shortcode from [data-shortcode] attribute on target element
   * `shortcode_to_html` - {func} _(shortcode, comments, callback)_ - Takes a shortcode and returns rendered html from it
+  * `bind_shortcode_edit` - {func} _(editor)_ - Binds all shortcode wraps in editor to show edit button on hover
+  * `show_shortcode_button` - {func} _(shortcode_wrap)_ - shows edit shortcode button
+  * `hide_shortcode_button` - {func} - hide edit shortcode button
   * `getCaretPositionPx` - {func} - Returns pixel position of current caret position
   * `getSelectionText` - {func} - Returns currently selected text
   * `insertHtmlAtCaret` - {func} _(html, sel, range)_ - Inserts html at current caret position
