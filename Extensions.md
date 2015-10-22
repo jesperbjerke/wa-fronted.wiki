@@ -29,7 +29,7 @@ tinymce.PluginManager.add( 'myPlugin', function( editor ) {
 		tooltip : wa_fronted.i18n('This is my button'),
 		text    : '!',
 		onclick : function() {
-                    alert('yaay!');
+			alert('!');
 		}
 	});
 });
