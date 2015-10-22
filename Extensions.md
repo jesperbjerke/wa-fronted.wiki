@@ -21,43 +21,21 @@ wa_fronted.add_action('on_init', function(){
 });
 ````
 
-Next we need to create an Medium Extension. Below is a simple example, more about Medium Extensions can be read [here](https://github.com/yabwe/medium-editor/wiki/Custom-Buttons-and-Extensions).
+Next we need to create a TinyMCE plugin. Below is a simple example, more about TinyMCE plugins and custom buttons can be found in the WordPress documentation.
 
 ````javascript
-var My_Button_Extension = MediumEditor.Extension.extend({
-    name: 'myButtonExtension ',
-
-    init: function(){
-        //Create the button element
-        this.button = this.document.createElement('button');
-
-         //Add classes to the button
-        this.button.classList.add('medium-editor-action');
-        this.button.classList.add('myButtonExtension ');
-
-         //Add titlte attribute
-        this.button.title = 'render shortcode';
-
-        //Button icon. Can optionally be a FontAwesome icon
-        this.button.innerHTML = '<i class="fa fa-smile-o"></i>';
-
-         //Bind a function to the click event
-         var container = this.base.elements[0];
-        this.on(this.button, 'click', this.handleClick.bind(this, container));
-     },
-
-    getButton: function () {
-         //Return button element when Medium calls for it
-        return this.button;
-    },
-
-    handleClick: function (event) {
-        alert('Yaaaaaay!');
-    }
+tinymce.PluginManager.add( 'myPlugin', function( editor ) {
+	editor.addButton('myButton', {
+		tooltip : wa_fronted.i18n('This is my button'),
+		text    : '!',
+		onclick : function() {
+                    alert('yaay!');
+		}
+	});
 });
 ````
 
-And  then we add it to the extensions-object in the editor through a filter.
+And  then we add it to the array of plugins to be loaded in the editor through a filter.
 
 ````javascript
 wa_fronted.add_action('on_init', function(){
@@ -65,9 +43,9 @@ wa_fronted.add_action('on_init', function(){
         return buttons.push('myButton');
      });
 
-    wa_fronted.add_filter('medium_extensions', function(extensions, options){
-         extensions.myButtonExtension = new My_Button_Extension(options);
-         return extensions;
+    wa_fronted.add_filter('editor_plugins', function(plugins, options){
+         plugins.push('myPlugin');
+         return plugins;
      });
 });
 ````
