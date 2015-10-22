@@ -15,6 +15,7 @@
 
 * **on_init** runs within the wa_fronted.initialize function
 * **on_bind** runs within the wa_fronted.bind function
+* **on_tinymce_setup** runs within the `setup` function of TinyMCE, passes 3 arguments, TinyMCE editor object, current editor options and full options object
 * **on_setup_editor** if the option `native` is false, this action will run instead of the regular editor setup, passes 3 arguments, jQuery object of editor container, current editor options and full options object
 * **shortcode_action_{shortcode base}** if you've added your shortcode base to `shortcode_actions`, this action will be called instead of showing the shortcode edit input
 
