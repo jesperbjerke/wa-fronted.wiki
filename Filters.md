@@ -15,7 +15,7 @@
 > The javascript filters functions very similarly to their native PHP counterparts. Only difference is that these functions resides within the `wa_fronted` object, so to call the `add_filter` function, you type like so: `wa_fronted.add_filter('filter_name', function(value){ return value; });`
 
 * **toolbar_buttons** modify the buttons available to the editor toolbar (2 arguments), passes an array of strings as the first argument *(which should be returned)* and current editor options as second
-* **medium_extensions** modify extensions of the Medium Editor (2 arguments), passes an object with active extensions as the first argument *(which should be returned)*, and current editor options as second. Want to make a toolbar extension? [Look here](https://github.com/yabwe/medium-editor/tree/master/src/js/extensions)
+* **editor_plugins** modify plugins loaded in TinyMCE (2 arguments), passes an object with active extensions as the first argument *(which should be returned)*, and current editor options as second.
 * **validate** add a custom validation method. Should only return true or false (4 arguments), `bool` (result), `value to validate`, `validation method called`, `comparison value`
 * **validation_msg** add a custom validation error message (3 arguments), `message`, `validation method`, `comparison value`
 * **revision_content** modify the contents of the revision field (3 arguments), `new_content` (revision contents), `editor` (editor object + options), `revision` (revision object), `new_content` (revision contents)
