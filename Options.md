@@ -1,5 +1,6 @@
-These are options that can be used in the `wa_fronted_options` filter
+These are options that can be used in the `wa_fronted_options` filter. Defaults can be set both in the top level of the array and per post type.
 
+* **init_on_load** (optional, bool): `true` (default, editing will be enabled on page load), `false` (a button in admin bar will be added where editing can be enabled)
 * **native** (optional, bool): `true` (default, setup the native editor), `false` (utilize the do_action function instead)
 * **direction** (optional, string): `ltr` (default, left-to-right reading direction), `rtl` (right-to-left reading direction)
 * **container** (required, string): selector of wrapping element of what you want to edit. Can be any valid jQuery selector string
