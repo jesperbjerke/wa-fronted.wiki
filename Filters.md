@@ -23,5 +23,7 @@
 * **image_upload_toolbar** modify the array of button elements that is shown together with the image upload button (2 arguments), `buttons`, `editor_options`
 * **image_edit_toolbar** modify the array of button elements that is shown in the image edit toolbar (2 arguments), `buttons`, `editor_options`
 * **shortcode_actions** add your shortcode base to be called within `shortcode_action_{shortcode base}` instead of the regular shortcode edit input
+* **save_extra_data** if you need to pass additional data through ajax upon save, use this filter, (3 arguments), ``data_to_save`, `content` (regular content to be saved), `editor_options` 
+* **autosave_extra_data** if you need to pass additional data through ajax upon autosave, use this filter, (3 arguments), ``data_to_save`, `content` (regular content to be saved), `editor_options`
 
 *I'll try to add filters where I see it could be useful, but if you are missing one, please post an issue requesting it*
