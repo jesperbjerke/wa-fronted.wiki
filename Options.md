@@ -1,6 +1,7 @@
 These are options that can be used in the `wa_fronted_options` filter. Defaults can be set both in the top level of the array and per post type.
 
 * **init_on_load** (optional, bool): `true` (default, editing will be enabled on page load), `false` (a button in admin bar will be added where editing can be enabled)
+* **auto_configure** (optional, bool): `true` (default, Automatic config of `post_content`, `post_title` and `post_thumbnail` if no settings are set, requires editable contents to be in a wrapping container with class `hentry` like `<article class="hentry"><h1 class="entry-title"></h1><div class="entry-content"></entry-content></article>`), `false` (do not auto configure)
 * **native** (optional, bool): `true` (default, setup the native editor), `false` (utilize the do_action function instead)
 * **direction** (optional, string): `ltr` (default, left-to-right reading direction), `rtl` (right-to-left reading direction)
 * **container** (required, string): selector of wrapping element of what you want to edit. Can be any valid jQuery selector string
