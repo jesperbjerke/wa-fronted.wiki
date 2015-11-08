@@ -18,5 +18,6 @@
 * **on_tinymce_setup** runs within the `setup` function of TinyMCE, passes 3 arguments, TinyMCE editor object, current editor options and full options object
 * **on_setup_editor** if the option `native` is false, this action will run instead of the regular editor setup, passes 3 arguments, jQuery object of editor container, current editor options and full options object
 * **shortcode_action_{shortcode base}** if you've added your shortcode base to `shortcode_actions`, this action will be called instead of showing the shortcode edit input
+* **acf_refresh_contents** called when acf contents have been refreshed. This is useful if you need to reinitialize something, like a google map. Passes 2 arguments, editor jQuery object and editor options.
 
 *I'll try to add hooks where I see it could be useful, but if you are missing one, please post an issue requesting it*
