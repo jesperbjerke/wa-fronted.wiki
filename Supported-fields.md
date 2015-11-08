@@ -14,6 +14,8 @@
 * Select (dropdown) `meta_select`
 
 ### ACF field types
+> All ACF fields should be working but fields not listed below will bring up a settings modal with related editing UI. Upon save, the editor element will be refreshed and inserted in its entirety.
+
 * Text
 * Text Area
 * Number
