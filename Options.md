@@ -1,6 +1,7 @@
 These are options that can be used in the `wa_fronted_options` filter. Defaults can be set both in the top level of the array and per post type.
 
 * **init_on_load** (optional, bool): `true` (default, editing will be enabled on page load), `false` (a button in admin bar will be added where editing can be enabled)
+* **add_new** (optional, book) : `true` (default, ability to add new from frontend will be enabled), `false` (feature is disabled)
 * **auto_configure** (optional, bool): `true` (default, Automatic config of `post_content`, `post_title` and `post_thumbnail` if no settings are set, `false` (do not auto configure)
 * **native** (optional, bool): `true` (default, setup the native editor), `false` (utilize the do_action function instead)
 * **direction** (optional, string): `ltr` (default, left-to-right reading direction), `rtl` (right-to-left reading direction)
